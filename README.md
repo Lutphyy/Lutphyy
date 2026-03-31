@@ -21,8 +21,8 @@ Saya suka mencoba berbagai teknologi dan terus belajar mengikuti perkembangan za
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lutphyy&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lutphyy&theme=tokyonight" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Lutphyy&show_icons=true&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=Lutphyy&theme=tokyonight" />
 </p>
 
 ---
