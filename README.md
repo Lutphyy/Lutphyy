@@ -5,7 +5,7 @@
 
 ## 🧑‍💻 Introduction
 
-Halo! Saya **Luthfi Hesya Pratama**, seorang developer yang hobi dan sering ngulik di bidang web development 🌐
+Halo! Saya **Luthfi Hesya Pratama**, seorang developer yang hobi dan sering ngulik di bidang web, ai, dan bahkan sistem development🌐
 Saya suka mencoba berbagai teknologi dan terus belajar mengikuti perkembangan zaman.
 
 ---
@@ -37,7 +37,6 @@ Saya suka mencoba berbagai teknologi dan terus belajar mengikuti perkembangan za
 ## 😄 Fun Facts
 
 * 🔥 Sering ngoding dan eksplor hal baru
-* ☕ Ngoding ditemani kopi biar makin fokus
 * 🤖 Lagi tertarik dan belajar di bidang AI
 
 ---
